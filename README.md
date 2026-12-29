@@ -2,7 +2,7 @@
 
 Your creative workspace.
 
-**Alpha v0.202 — public build**
+**Alpha v0.254 — public build**
 
 [Launch online](https://obliu.github.io/blackboard/) · [Download HTML](https://obliu.github.io/blackboard/download.html) · [Raw standalone file](https://raw.githubusercontent.com/obliu/blackboard/main/blackboard-alpha.html)
 
