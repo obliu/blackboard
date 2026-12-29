@@ -28,6 +28,9 @@ A lightweight, offline-first visual workspace for collecting ideas, reference im
 - Floor plan tools, geometric forms, arrows, rotation and Shift angle snapping.
 - Classic provides a simplified interface without Liquid Glass animations.
 
+- Improved clipboard import, with multiline text handling and a success notification after media is imported.
+- Double-click an image in Select mode to replace it, retaining its position, size, rotation and grouping.
+
 ## Star Atlas
 
 - Separate project galaxies, project-local solar systems and canvas star maps with independent navigation.
@@ -87,7 +90,7 @@ Projects are stored locally in the browser. Export important projects and worksp
 
 ## Development status
 
-Current public build: **Alpha Test 254 (v0.254)**. Visual effects and interaction compatibility remain under testing.
+Current public build: **Alpha Test 255 (v0.255)**. Visual effects and interaction compatibility remain under testing.
 
 ## Public distribution
 
