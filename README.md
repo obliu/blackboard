@@ -53,6 +53,14 @@ A lightweight, offline-first visual workspace for collecting ideas, reference im
 - Star Atlas wheel navigation and camera updates have been refined for smoother zoom, with optional FPS display off by default and consistent logo alignment across views.
 - Latest procedural visuals and GPU effects are experimental; 
 
+## Alpha Test 263 — latest updates
+
+- Desktop canvas motion uses the native, sharp rendering path for drag, wheel zoom and the zoom slider, targeting up to 144 FPS on supported hardware. The optional FPS counter reports measured frame cadence; actual FPS varies by browser, display and device.
+- Star Atlas mobile features a compact toolbar, Audio and Pan in More Tools, non-overlapping minimaps, top-right galaxy controls, and two-finger pinch zoom on the galaxy views and minimaps.
+- iOS Home Screen metadata and safe-area handling, with transparent monochrome Blackboard icons and light/dark variants. The operating system controls final Home Screen icon presentation.
+- Switching into Star Atlas returns to the homepage and replays the configured startup intro. Mobile cinematic rendering uses a higher-resolution Retina path and an aspect-preserving, brighter chromatic nebula.
+- Focused JavaScript, camera and touch-gesture checks passed; physical iPhone rendering and real-device frame rates remain to be verified.
+
 ## Getting started
 
 Save `blackboard-alpha.html` and open it in a modern desktop browser. No installation or build step is required. Developer and animation previews are integrated into Settings: Radar backup animation under Intro, and notification preview under Star Atlas → Interface & controls → Notifications. The payment simulation is hidden. 
@@ -90,7 +98,7 @@ Projects are stored locally in the browser. Export important projects and worksp
 
 ## Development status
 
-Current public build: **Alpha Test 255 (v0.255)**. Visual effects and interaction compatibility remain under testing.
+Current public build: **Alpha Test 263 (v0.263)**. Visual effects and interaction compatibility remain under testing.
 
 ## Public distribution
 
