@@ -53,7 +53,15 @@ A lightweight, offline-first visual workspace for collecting ideas, reference im
 - Star Atlas wheel navigation and camera updates have been refined for smoother zoom, with optional FPS display off by default and consistent logo alignment across views.
 - Latest procedural visuals and GPU effects are experimental; 
 
-## Alpha Test 263 — latest updates
+## Alpha Test 289 — latest updates
+
+- New collapsible Performance section, containing the existing preset selector and the three optional canvas optimizations.
+- Viewport image renderer (Auto), Fast canvas UI (Auto), and Smart image memory (Auto) are off by default. Explicitly enabled preferences remain opt-in; Reset all settings returns them to off.
+- Includes incremental workspace records, binary media deduplication, staged project opening, image quality controls with original-image download, viewport culling, and improved performance diagnostics.
+- New creative tools include Sector cards, Smoker layers with reasons/votes, and first-project setup preferences.
+- JavaScript syntax and focused simulated regression checks passed. Actual browser FPS and mobile visuals still require real-device validation.
+
+## Alpha Test 263
 
 - Desktop canvas motion uses the native, sharp rendering path for drag, wheel zoom and the zoom slider, targeting up to 144 FPS on supported hardware. The optional FPS counter reports measured frame cadence; actual FPS varies by browser, display and device.
 - Star Atlas mobile features a compact toolbar, Audio and Pan in More Tools, non-overlapping minimaps, top-right galaxy controls, and two-finger pinch zoom on the galaxy views and minimaps.
@@ -98,7 +106,7 @@ Projects are stored locally in the browser. Export important projects and worksp
 
 ## Development status
 
-Current public build: **Alpha Test 263 (v0.263)**. Visual effects and interaction compatibility remain under testing.
+Current public build: **Alpha Test 289 (v0.289)**. Visual effects and interaction compatibility remain under testing.
 
 ## Public distribution
 
